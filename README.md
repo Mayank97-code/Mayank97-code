@@ -9,7 +9,7 @@
 ---
 
 ## About
-I build and automate cloud infrastructure and delivery pipelines. I have 5 years in IT, 3.5+ of them focused on DevOps, mostly on AWS, Kubernetes and CI/CD. I like secure, repeatable setups: infrastructure as code, keyless authentication, and pipelines that catch problems early.
+I build and automate cloud infrastructure and delivery pipelines. I have 5 years of IT experience focused on DevOps, mostly on AWS, Kubernetes and CI/CD. I like secure, repeatable setups: infrastructure as code, keyless authentication, and pipelines that catch problems early.
 
 ## Certifications
 ![AWS DevOps Engineer Professional](https://img.shields.io/badge/AWS%20Certified-DevOps%20Engineer%20Professional-FF9900)
