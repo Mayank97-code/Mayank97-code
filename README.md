@@ -15,7 +15,6 @@ I build and automate cloud infrastructure and delivery pipelines. I have 5 years
 ![AWS DevOps Engineer Professional](https://img.shields.io/badge/AWS%20Certified-DevOps%20Engineer%20Professional-FF9900)
 ![AWS AI Practitioner](https://img.shields.io/badge/AWS%20Certified-AI%20Practitioner-FF9900)
 ![AWS Cloud Practitioner](https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-FF9900)
-![CKA](https://img.shields.io/badge/Kubernetes-CKA%20in%20progress-326CE5)
 
 ## Featured project
 
@@ -30,7 +29,6 @@ When a GitLab merge request pipeline fails, a job sends the cleaned log to Amazo
 
 ## What I'm working on
 - 🔨 A GitOps platform on EKS with ArgoCD (app-of-apps) and Terraform
-- 📚 Preparing for the CKA exam
 - 🧪 Exploring AI agents and MCP servers for DevOps work
 
 ## Tech stack
